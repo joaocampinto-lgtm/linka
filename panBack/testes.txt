@@ -1,0 +1,28 @@
+get historico
+{
+  "usuario_id": 1,
+  "rodada_id": 1
+}
+
+post/put historico
+{
+ "vida": 0,
+ "tentativas": 6,
+ "status": "derrota",
+ "tempo1": 1,
+ "tempo2": 9,
+ "tempo3": 10,
+ "usuario_id": 1,
+ "rodada_id": 1
+}
+
+usuario
+{
+   "email": "burba@legal",
+   "nome": "burba bonita",
+   "senha": "burba=joao"
+}
+
+
+fazer botoes clicaveis e desclicaveis no tabuleiro; vai clicando e pode desclicar qualquer um e tals, formando 3 da mesma 
+categoria eles ficam de outra cor, selecionados e nao selecionados tmb ficam de outra cor  

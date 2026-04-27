@@ -1,0 +1,27 @@
+LINKA (não houve funcionalidades pendentes/não implementadas)
+Caso não tenha conta:
+fulano
+fulano@gmail.com
+123fulano
+
+Caso já tenha conta:
+fulano
+123fulano
+
+Tela geral aparece
+
+Na navbar:
+? → um “como jogar”
+conta do fulano → aparece os dados do fulano, podendo editar senha, excluir conta e ver rodadas já jogadas
+sair da conta → sai da conta
+ranking dos jogadores → exibe ranking de todos os jogadores cadastrados (jogadores empatados ficam na mesma posição e jogadores sem nenhum jogo não têm posição)
+
+
+Tela principal:
+Um calendário do mês atual e todos os seus dias, com um jogo diferente para cada dia, com o dia atual destacado, com as rodadas já jogadas destacadas e bloqueadas.
+Escolha um dia para jogar (caso não for escolhido, não é possível iniciar uma rodada).
+Cada dia há uma rodada; cada rodada há 9 palavras divididas em 3 categorias, todas separadas em botões clicáveis e desclicáveis.
+Iniciando a rodada, você tem 3 minutos no cronômetro para juntar as 3 categorias; a cada erro perde uma vida e você tem 3 no total; pode-se usar sua dica para ajudar a adivinhar uma categoria específica e aleatória.
+No final, há um relatório (quanto tempo por categoria e o total, quantas vidas gastas, dica utilizada ou não).
+
+LINK PARA O VÍDEO DO YOUTUBE:https://youtu.be/oQySSOFEftg?si=wngY6WY-tbsrhFi1
